@@ -29,13 +29,13 @@ Everything runs on your own machine. No model, no upload.
 As an agent skill, with the [skills CLI](https://skills.sh):
 
 ```bash
-npx skills add sagarmohansingh02-cloud/agent-ears
+npx skills add Sagarmohann/agent-ears
 ```
 
 Or clone it and use the script directly:
 
 ```bash
-git clone https://github.com/sagarmohansingh02-cloud/agent-ears
+git clone https://github.com/Sagarmohann/agent-ears
 ```
 
 It needs Python 3.9+, `numpy` (`pip install numpy`) and [ffmpeg](https://ffmpeg.org) on your PATH.
