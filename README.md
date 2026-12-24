@@ -44,8 +44,6 @@ It needs Python 3.9+, `numpy` (`pip install numpy`) and [ffmpeg](https://ffmpeg.
 
 It measures timing, level and tone. It does not recognise words, instruments or quality. On music with a loose or changing tempo it says the beat is weak, and it may count at half or double speed.
 
-If you also want an agent that makes sounds, look at [earshot](https://github.com/Leonxlnx/earshot) by Leon Lin, a separate and much larger project.
-
 ## Test
 
 ```bash
@@ -53,6 +51,10 @@ python3 tests/test_ears.py
 ```
 
 It builds a click track with known answers and checks what the tool reports.
+
+## Credits
+
+The idea of giving an agent ears comes from [earshot](https://github.com/Leonxlnx/earshot) by Leon Lin, which both makes and listens to sound and does far more. agent-ears is a small, separate tool with its own code, for measuring audio only.
 
 ## License
 
